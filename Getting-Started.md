@@ -17,7 +17,7 @@ After we've determined the plugin directory we can download the 128T Plugin. [Th
 
 ```
 # Download Into TMP
-curl -L -o /tmp/128T-datasource.tar.gz https://github.com/128technology/grafana-datasource/releases/download/v0.1/128T-datasource.tar.gz
+curl -L -o /tmp/128T-datasource.tar.gz https://github.com/128technology/grafana-datasource/releases/download/v0.2/128T-datasource.tar.gz
 
 # Create the 128T plugin directory
 sudo mkdir /var/lib/grafana/plugins/128T-datasource
